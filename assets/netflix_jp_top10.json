@@ -1,8 +1,8 @@
 {
   "source": "Netflix Top 10 (公式) × TMDB",
   "region": "JP",
-  "week": "2026-11-22",
-  "generated_at": "2026-11-28",
+  "week": "2026-11-29",
+  "generated_at": "2026-12-02",
   "films": [
     {
       "rank": 1,
@@ -16,56 +16,56 @@
     {
       "rank": 2,
       "type": "movie",
-      "id": 1616687,
-      "title": "逆襲",
-      "poster": "/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
-      "year": "2026",
-      "netflix_title": "Never Surrender"
+      "id": 1442021,
+      "title": "「桐島です」",
+      "poster": "/qKvg0cGY6nj7HDaNJvqyFJVZpAI.jpg",
+      "year": "2025",
+      "netflix_title": "I Am KIRISHIMA"
     },
     {
       "rank": 3,
       "type": "movie",
-      "id": 940721,
-      "title": "ゴジラ-1.0",
-      "poster": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
-      "year": "2023",
-      "netflix_title": "Godzilla Minus One"
+      "id": 1418217,
+      "title": "盤上の向日葵",
+      "poster": "/4tNBc0VX40IjoK7VHqSsFdupiQI.jpg",
+      "year": "2025",
+      "netflix_title": "The Final Piece"
     },
     {
       "rank": 4,
       "type": "movie",
-      "id": 1359916,
-      "title": "秒速5センチメートル",
-      "poster": "/nhvPn4TsUQk5ZBk9T9RBW7v7z1J.jpg",
+      "id": 1559125,
+      "title": "ヒグマ!!",
+      "poster": "/tS4a25k00z6Oesl8VPpmpy0Pgat.jpg",
       "year": "2025",
-      "netflix_title": "5 Centimeters Per Second"
+      "netflix_title": "Higuma!! The Killer Bear"
     },
     {
       "rank": 5,
       "type": "movie",
-      "id": 1198337,
-      "title": "おまえの罪を自白しろ",
-      "poster": "/me37QZAORvdSyIZH0j3b0HoOeK7.jpg",
-      "year": "2023",
-      "netflix_title": "Confess to Your Crimes"
+      "id": 823625,
+      "title": "ブラックライト",
+      "poster": "/atqsQGyWfDM2MnWlnobaXImEc2O.jpg",
+      "year": "2022",
+      "netflix_title": "Blacklight"
     },
     {
       "rank": 6,
       "type": "movie",
-      "id": 447185,
-      "title": "斉木楠雄のΨ難",
-      "poster": "/g8vgcpYYOs1ZmF47KJLnxeSQytc.jpg",
-      "year": "2017",
-      "netflix_title": "Psychic Kusuo"
+      "id": 387811,
+      "title": "Non ti conosco più",
+      "poster": "/idsBeW5M3OHekfOMowEFE25Utry.jpg",
+      "year": "1936",
+      "netflix_title": "I Don't Know You,"
     },
     {
       "rank": 7,
       "type": "movie",
-      "id": 1281484,
-      "title": "お母さんが一緒",
-      "poster": "/iqrcEc0p8QvPodPsYRGuMV7ushW.jpg",
-      "year": "2024",
-      "netflix_title": "To Mom, With Love"
+      "id": 1595124,
+      "title": "リリスとシンデレラのおとぎの王国",
+      "poster": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "year": "2026",
+      "netflix_title": "Steps"
     },
     {
       "rank": 8,
@@ -79,20 +79,20 @@
     {
       "rank": 9,
       "type": "movie",
-      "id": 970347,
-      "title": "ザ・キラー ジョン・ウー/暗殺者の挽歌",
-      "poster": "/6PCnxKZZIVRanWb710pNpYVkCSw.jpg",
-      "year": "2024",
-      "netflix_title": "The Killer"
+      "id": 940721,
+      "title": "ゴジラ-1.0",
+      "poster": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
+      "year": "2023",
+      "netflix_title": "Godzilla Minus One"
     },
     {
       "rank": 10,
       "type": "movie",
-      "id": 1311511,
-      "title": "アイミタガイ",
-      "poster": "/eKwYJPGUUEKmxMAHhlUEUXQszmn.jpg",
-      "year": "2024",
-      "netflix_title": "Aimitagai"
+      "id": 1458300,
+      "title": "モスキートボウル",
+      "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "year": "2026",
+      "netflix_title": "The Mosquito Bowl"
     }
   ],
   "tv": [
@@ -108,11 +108,11 @@
     {
       "rank": 2,
       "type": "tv",
-      "id": 157926,
-      "title": "トークサバイバー！",
-      "poster": "/kM6CTrrlpQNKZJoIsJb9XEoloWX.jpg",
-      "year": "2022",
-      "netflix_title": "Last One Standing"
+      "id": 300523,
+      "title": "プルンギル －青の道－",
+      "poster": "/obML3FHXrGqp420o5A4lwffXEjT.jpg",
+      "year": "2026",
+      "netflix_title": "The Blue Road"
     },
     {
       "rank": 3,
@@ -126,6 +126,15 @@
     {
       "rank": 4,
       "type": "tv",
+      "id": 343634,
+      "title": "ピクチャログ ー ESCAPE from 大喜利 LABYRINTH ー",
+      "poster": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+      "year": "2026",
+      "netflix_title": "Picturelogue ～Escape From Oogiri Labyrinth～"
+    },
+    {
+      "rank": 5,
+      "type": "tv",
       "id": 220542,
       "title": "薬屋のひとりごと",
       "poster": "/5ZZlbaJleRsAO08qWK6ZTOe9g3Z.jpg",
@@ -133,7 +142,16 @@
       "netflix_title": "The Apothecary Diaries"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "type": "tv",
+      "id": 157926,
+      "title": "トークサバイバー！",
+      "poster": "/kM6CTrrlpQNKZJoIsJb9XEoloWX.jpg",
+      "year": "2022",
+      "netflix_title": "Last One Standing"
+    },
+    {
+      "rank": 7,
       "type": "tv",
       "id": 332261,
       "title": "ポリティカルパン",
@@ -142,49 +160,31 @@
       "netflix_title": "PoliticaLupin"
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "type": "tv",
+      "id": 104033,
+      "title": "鉄の骨",
+      "poster": "/z5OJCrHxw41cRQGfqYRv6mT3o20.jpg",
+      "year": "2020",
+      "netflix_title": "Bones of Steel"
+    },
+    {
+      "rank": 9,
+      "type": "tv",
+      "id": 326247,
+      "title": "フールナイト",
+      "poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+      "year": "2026",
+      "netflix_title": "Fool Night"
+    },
+    {
+      "rank": 10,
       "type": "tv",
       "id": 300527,
       "title": "俺のこと、なんか言ってた？",
       "poster": "/3TBbZzu33YTEtH5DHgHWSGiDiAO.jpg",
       "year": "2026",
       "netflix_title": "Did Someone Happen to Mention Me?"
-    },
-    {
-      "rank": 7,
-      "type": "tv",
-      "id": 218038,
-      "title": "VIVANT",
-      "poster": "/5YtrWYAuw8wQwDKHSlVLmohpFw2.jpg",
-      "year": "2023",
-      "netflix_title": "Vivant"
-    },
-    {
-      "rank": 8,
-      "type": "tv",
-      "id": 300523,
-      "title": "プルンギル －青の道－",
-      "poster": "/obML3FHXrGqp420o5A4lwffXEjT.jpg",
-      "year": "2026",
-      "netflix_title": "The Blue Road"
-    },
-    {
-      "rank": 9,
-      "type": "tv",
-      "id": 320909,
-      "title": "ホタルの嫁入り",
-      "poster": "/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg",
-      "year": "2026",
-      "netflix_title": "Firefly Wedding"
-    },
-    {
-      "rank": 10,
-      "type": "tv",
-      "id": 309202,
-      "title": "パンどろぼう",
-      "poster": "/1vhGbttw7Pf4QYwd4GngBiMsjGu.jpg",
-      "year": "2026",
-      "netflix_title": "Pandorobo"
     }
   ]
 }
