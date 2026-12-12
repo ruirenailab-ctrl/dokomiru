@@ -1,44 +1,44 @@
 {
   "source": "Netflix Top 10 (公式) × TMDB",
   "region": "JP",
-  "week": "2026-11-29",
-  "generated_at": "2026-12-02",
+  "week": "2026-12-06",
+  "generated_at": "2026-12-12",
   "films": [
     {
       "rank": 1,
       "type": "movie",
-      "id": 1654940,
-      "title": "余命一年、男をかう",
-      "poster": "/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
-      "year": "2026",
-      "netflix_title": "One Year to Live, Buy a Man"
+      "id": 387811,
+      "title": "Non ti conosco più",
+      "poster": "/idsBeW5M3OHekfOMowEFE25Utry.jpg",
+      "year": "1936",
+      "netflix_title": "I Don't Know You,"
     },
     {
       "rank": 2,
       "type": "movie",
-      "id": 1442021,
-      "title": "「桐島です」",
-      "poster": "/qKvg0cGY6nj7HDaNJvqyFJVZpAI.jpg",
-      "year": "2025",
-      "netflix_title": "I Am KIRISHIMA"
+      "id": 1591961,
+      "title": "僕の狂ったフェミ彼女",
+      "poster": "/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+      "year": "2026",
+      "netflix_title": "My Crazy Feminist Girlfriend"
     },
     {
       "rank": 3,
       "type": "movie",
-      "id": 1418217,
-      "title": "盤上の向日葵",
-      "poster": "/4tNBc0VX40IjoK7VHqSsFdupiQI.jpg",
-      "year": "2025",
-      "netflix_title": "The Final Piece"
+      "id": 955555,
+      "title": "犯罪都市 NO WAY OUT",
+      "poster": "/vzajr9oUtK8E5LrDkJOArCKkBuK.jpg",
+      "year": "2023",
+      "netflix_title": "The Roundup: No Way Out"
     },
     {
       "rank": 4,
       "type": "movie",
-      "id": 1559125,
-      "title": "ヒグマ!!",
-      "poster": "/tS4a25k00z6Oesl8VPpmpy0Pgat.jpg",
+      "id": 1423008,
+      "title": "#真相をお話しします",
+      "poster": "/bUVMr0HONoScZ6IicVK3Wyi4OmP.jpg",
       "year": "2025",
-      "netflix_title": "Higuma!! The Killer Bear"
+      "netflix_title": "#Iwilltellyouthetruth"
     },
     {
       "rank": 5,
@@ -52,124 +52,61 @@
     {
       "rank": 6,
       "type": "movie",
-      "id": 387811,
-      "title": "Non ti conosco più",
-      "poster": "/idsBeW5M3OHekfOMowEFE25Utry.jpg",
-      "year": "1936",
-      "netflix_title": "I Don't Know You,"
+      "id": 1654940,
+      "title": "余命一年、男をかう",
+      "poster": "/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
+      "year": "2026",
+      "netflix_title": "One Year to Live, Buy a Man"
     },
     {
       "rank": 7,
       "type": "movie",
-      "id": 1595124,
-      "title": "リリスとシンデレラのおとぎの王国",
-      "poster": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "year": "2026",
-      "netflix_title": "Steps"
+      "id": 717090,
+      "title": "狎鴎亭スターダム",
+      "poster": "/6SZVY0ZxJy9ZZ2BaS9DGGWlPPd5.jpg",
+      "year": "2022",
+      "netflix_title": "Men of Plastic"
     },
     {
       "rank": 8,
       "type": "movie",
-      "id": 1551025,
-      "title": "ガーディングスター",
-      "poster": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "year": "2026",
-      "netflix_title": "Guarding Stars"
+      "id": 1418217,
+      "title": "盤上の向日葵",
+      "poster": "/4tNBc0VX40IjoK7VHqSsFdupiQI.jpg",
+      "year": "2025",
+      "netflix_title": "The Final Piece"
     },
     {
       "rank": 9,
       "type": "movie",
-      "id": 940721,
-      "title": "ゴジラ-1.0",
-      "poster": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
-      "year": "2023",
-      "netflix_title": "Godzilla Minus One"
+      "id": 1248698,
+      "title": "スマホを落としただけなのに ～最終章～ ファイナル ハッキング ゲーム",
+      "poster": "/bPUqhG4OXosNKMg5siqaSEGDXQE.jpg",
+      "year": "2024",
+      "netflix_title": "Stolen Identity Final Hacking Game"
     },
     {
       "rank": 10,
       "type": "movie",
-      "id": 1458300,
-      "title": "モスキートボウル",
-      "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "year": "2026",
-      "netflix_title": "The Mosquito Bowl"
+      "id": 1482240,
+      "title": "BADBOYS -THE MOVIE-",
+      "poster": "/sYQsD8w2uANFKy0vQYxg2SFGOjL.jpg",
+      "year": "2025",
+      "netflix_title": "Badboys -the Movie-"
     }
   ],
   "tv": [
     {
       "rank": 1,
       "type": "tv",
-      "id": 332713,
-      "title": "南田南弁護士は天才肌",
-      "poster": "/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
+      "id": 344318,
+      "title": "ハニートラップ",
+      "poster": "/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
       "year": "2026",
-      "netflix_title": "Extraordinary Attorney Minami"
+      "netflix_title": "HONEY TRAP"
     },
     {
       "rank": 2,
-      "type": "tv",
-      "id": 300523,
-      "title": "プルンギル －青の道－",
-      "poster": "/obML3FHXrGqp420o5A4lwffXEjT.jpg",
-      "year": "2026",
-      "netflix_title": "The Blue Road"
-    },
-    {
-      "rank": 3,
-      "type": "tv",
-      "id": 329490,
-      "title": "LOST10",
-      "poster": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
-      "year": "2026",
-      "netflix_title": "LOST10"
-    },
-    {
-      "rank": 4,
-      "type": "tv",
-      "id": 343634,
-      "title": "ピクチャログ ー ESCAPE from 大喜利 LABYRINTH ー",
-      "poster": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-      "year": "2026",
-      "netflix_title": "Picturelogue ～Escape From Oogiri Labyrinth～"
-    },
-    {
-      "rank": 5,
-      "type": "tv",
-      "id": 220542,
-      "title": "薬屋のひとりごと",
-      "poster": "/5ZZlbaJleRsAO08qWK6ZTOe9g3Z.jpg",
-      "year": "2023",
-      "netflix_title": "The Apothecary Diaries"
-    },
-    {
-      "rank": 6,
-      "type": "tv",
-      "id": 157926,
-      "title": "トークサバイバー！",
-      "poster": "/kM6CTrrlpQNKZJoIsJb9XEoloWX.jpg",
-      "year": "2022",
-      "netflix_title": "Last One Standing"
-    },
-    {
-      "rank": 7,
-      "type": "tv",
-      "id": 332261,
-      "title": "ポリティカルパン",
-      "poster": "/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
-      "year": "2026",
-      "netflix_title": "PoliticaLupin"
-    },
-    {
-      "rank": 8,
-      "type": "tv",
-      "id": 104033,
-      "title": "鉄の骨",
-      "poster": "/z5OJCrHxw41cRQGfqYRv6mT3o20.jpg",
-      "year": "2020",
-      "netflix_title": "Bones of Steel"
-    },
-    {
-      "rank": 9,
       "type": "tv",
       "id": 326247,
       "title": "フールナイト",
@@ -178,13 +115,76 @@
       "netflix_title": "Fool Night"
     },
     {
+      "rank": 3,
+      "type": "tv",
+      "id": 332713,
+      "title": "南田南弁護士は天才肌",
+      "poster": "/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
+      "year": "2026",
+      "netflix_title": "Extraordinary Attorney Minami"
+    },
+    {
+      "rank": 4,
+      "type": "tv",
+      "id": 329490,
+      "title": "LOST10",
+      "poster": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
+      "year": "2026",
+      "netflix_title": "LOST10"
+    },
+    {
+      "rank": 5,
+      "type": "tv",
+      "id": 343634,
+      "title": "ピクチャログ ー ESCAPE from 大喜利 LABYRINTH ー",
+      "poster": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+      "year": "2026",
+      "netflix_title": "Picturelogue ～Escape From Oogiri Labyrinth～"
+    },
+    {
+      "rank": 6,
+      "type": "tv",
+      "id": 220542,
+      "title": "薬屋のひとりごと",
+      "poster": "/5ZZlbaJleRsAO08qWK6ZTOe9g3Z.jpg",
+      "year": "2023",
+      "netflix_title": "The Apothecary Diaries"
+    },
+    {
+      "rank": 7,
+      "type": "tv",
+      "id": 218038,
+      "title": "VIVANT",
+      "poster": "/5YtrWYAuw8wQwDKHSlVLmohpFw2.jpg",
+      "year": "2023",
+      "netflix_title": "Vivant"
+    },
+    {
+      "rank": 8,
+      "type": "tv",
+      "id": 300523,
+      "title": "プルンギル －青の道－",
+      "poster": "/obML3FHXrGqp420o5A4lwffXEjT.jpg",
+      "year": "2026",
+      "netflix_title": "The Blue Road"
+    },
+    {
+      "rank": 9,
+      "type": "tv",
+      "id": 320909,
+      "title": "ホタルの嫁入り",
+      "poster": "/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg",
+      "year": "2026",
+      "netflix_title": "Firefly Wedding"
+    },
+    {
       "rank": 10,
       "type": "tv",
-      "id": 300527,
-      "title": "俺のこと、なんか言ってた？",
-      "poster": "/3TBbZzu33YTEtH5DHgHWSGiDiAO.jpg",
-      "year": "2026",
-      "netflix_title": "Did Someone Happen to Mention Me?"
+      "id": 157926,
+      "title": "トークサバイバー！",
+      "poster": "/kM6CTrrlpQNKZJoIsJb9XEoloWX.jpg",
+      "year": "2022",
+      "netflix_title": "Last One Standing"
     }
   ]
 }
