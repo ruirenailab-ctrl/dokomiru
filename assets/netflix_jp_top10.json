@@ -1,26 +1,26 @@
 {
   "source": "Netflix Top 10 (公式) × TMDB",
   "region": "JP",
-  "week": "2026-12-06",
-  "generated_at": "2026-12-12",
+  "week": "2026-12-13",
+  "generated_at": "2026-12-16",
   "films": [
     {
       "rank": 1,
-      "type": "movie",
-      "id": 387811,
-      "title": "Non ti conosco più",
-      "poster": "/idsBeW5M3OHekfOMowEFE25Utry.jpg",
-      "year": "1936",
-      "netflix_title": "I Don't Know You,"
-    },
-    {
-      "rank": 2,
       "type": "movie",
       "id": 1591961,
       "title": "僕の狂ったフェミ彼女",
       "poster": "/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
       "year": "2026",
       "netflix_title": "My Crazy Feminist Girlfriend"
+    },
+    {
+      "rank": 2,
+      "type": "movie",
+      "id": 1423008,
+      "title": "#真相をお話しします",
+      "poster": "/bUVMr0HONoScZ6IicVK3Wyi4OmP.jpg",
+      "year": "2025",
+      "netflix_title": "#Iwilltellyouthetruth"
     },
     {
       "rank": 3,
@@ -34,20 +34,20 @@
     {
       "rank": 4,
       "type": "movie",
-      "id": 1423008,
-      "title": "#真相をお話しします",
-      "poster": "/bUVMr0HONoScZ6IicVK3Wyi4OmP.jpg",
-      "year": "2025",
-      "netflix_title": "#Iwilltellyouthetruth"
+      "id": 394448,
+      "title": "ヒメアノ～ル",
+      "poster": "/gPxELHu6pigRe2Ebvo8QaB7qkne.jpg",
+      "year": "2016",
+      "netflix_title": "Himeanole"
     },
     {
       "rank": 5,
       "type": "movie",
-      "id": 823625,
-      "title": "ブラックライト",
-      "poster": "/atqsQGyWfDM2MnWlnobaXImEc2O.jpg",
-      "year": "2022",
-      "netflix_title": "Blacklight"
+      "id": 1223601,
+      "title": "SISU/シス 復讐の血闘",
+      "poster": "/uQ61BBy6fa4awIvpD4f5FowF1D5.jpg",
+      "year": "2025",
+      "netflix_title": "Sisu: Road to Revenge"
     },
     {
       "rank": 6,
@@ -61,38 +61,38 @@
     {
       "rank": 7,
       "type": "movie",
-      "id": 717090,
-      "title": "狎鴎亭スターダム",
-      "poster": "/6SZVY0ZxJy9ZZ2BaS9DGGWlPPd5.jpg",
-      "year": "2022",
-      "netflix_title": "Men of Plastic"
+      "id": 1515392,
+      "title": "バッド・デイ",
+      "poster": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "year": "2026",
+      "netflix_title": "Bad Day"
     },
     {
       "rank": 8,
       "type": "movie",
-      "id": 1418217,
-      "title": "盤上の向日葵",
-      "poster": "/4tNBc0VX40IjoK7VHqSsFdupiQI.jpg",
+      "id": 1566508,
+      "title": "Flight Risk",
+      "poster": "/m9JF4qGpJj2KCGWnTdiOY7GojCH.jpg",
       "year": "2025",
-      "netflix_title": "The Final Piece"
+      "netflix_title": "Flight Risk"
     },
     {
       "rank": 9,
       "type": "movie",
-      "id": 1248698,
-      "title": "スマホを落としただけなのに ～最終章～ ファイナル ハッキング ゲーム",
-      "poster": "/bPUqhG4OXosNKMg5siqaSEGDXQE.jpg",
-      "year": "2024",
-      "netflix_title": "Stolen Identity Final Hacking Game"
+      "id": 387811,
+      "title": "Non ti conosco più",
+      "poster": "/idsBeW5M3OHekfOMowEFE25Utry.jpg",
+      "year": "1936",
+      "netflix_title": "I Don't Know You,"
     },
     {
       "rank": 10,
       "type": "movie",
-      "id": 1482240,
-      "title": "BADBOYS -THE MOVIE-",
-      "poster": "/sYQsD8w2uANFKy0vQYxg2SFGOjL.jpg",
-      "year": "2025",
-      "netflix_title": "Badboys -the Movie-"
+      "id": 660064,
+      "title": "影裏",
+      "poster": "/mBdyiYIHAUV85QSiccWA56VXIRJ.jpg",
+      "year": "2019",
+      "netflix_title": "The Back of Shadow"
     }
   ],
   "tv": [
@@ -108,15 +108,6 @@
     {
       "rank": 2,
       "type": "tv",
-      "id": 326247,
-      "title": "フールナイト",
-      "poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-      "year": "2026",
-      "netflix_title": "Fool Night"
-    },
-    {
-      "rank": 3,
-      "type": "tv",
       "id": 332713,
       "title": "南田南弁護士は天才肌",
       "poster": "/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
@@ -124,7 +115,7 @@
       "netflix_title": "Extraordinary Attorney Minami"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "type": "tv",
       "id": 329490,
       "title": "LOST10",
@@ -133,16 +124,16 @@
       "netflix_title": "LOST10"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "type": "tv",
-      "id": 343634,
-      "title": "ピクチャログ ー ESCAPE from 大喜利 LABYRINTH ー",
-      "poster": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+      "id": 326247,
+      "title": "フールナイト",
+      "poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
       "year": "2026",
-      "netflix_title": "Picturelogue ～Escape From Oogiri Labyrinth～"
+      "netflix_title": "Fool Night"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "type": "tv",
       "id": 220542,
       "title": "薬屋のひとりごと",
@@ -162,11 +153,11 @@
     {
       "rank": 8,
       "type": "tv",
-      "id": 300523,
-      "title": "プルンギル －青の道－",
-      "poster": "/obML3FHXrGqp420o5A4lwffXEjT.jpg",
+      "id": 332261,
+      "title": "ポリティカルパン",
+      "poster": "/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
       "year": "2026",
-      "netflix_title": "The Blue Road"
+      "netflix_title": "PoliticaLupin"
     },
     {
       "rank": 9,
@@ -180,11 +171,11 @@
     {
       "rank": 10,
       "type": "tv",
-      "id": 157926,
-      "title": "トークサバイバー！",
-      "poster": "/kM6CTrrlpQNKZJoIsJb9XEoloWX.jpg",
-      "year": "2022",
-      "netflix_title": "Last One Standing"
+      "id": 283428,
+      "title": "氷の城壁",
+      "poster": "/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
+      "year": "2026",
+      "netflix_title": "The Ramparts of Ice"
     }
   ]
 }
