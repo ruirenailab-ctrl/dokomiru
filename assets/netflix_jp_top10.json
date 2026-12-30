@@ -1,8 +1,8 @@
 {
   "source": "Netflix Top 10 (公式) × TMDB",
   "region": "JP",
-  "week": "2026-12-20",
-  "generated_at": "2026-12-26",
+  "week": "2026-12-27",
+  "generated_at": "2026-12-30",
   "films": [
     {
       "rank": 1,
@@ -16,59 +16,68 @@
     {
       "rank": 2,
       "type": "movie",
-      "id": 1591961,
-      "title": "僕の狂ったフェミ彼女",
-      "poster": "/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+      "id": 1579433,
+      "title": "クロス・ミッション2",
+      "poster": "/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
       "year": "2026",
-      "netflix_title": "My Crazy Feminist Girlfriend"
+      "netflix_title": "Mission: Cross 2"
     },
     {
       "rank": 3,
       "type": "movie",
-      "id": 1515392,
-      "title": "バッド・デイ",
-      "poster": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "id": 1457866,
+      "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+      "poster": "/gEqfmochcRmyDQFThatTKQfH9GT.jpg",
       "year": "2026",
-      "netflix_title": "Bad Day"
+      "netflix_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH"
     },
     {
       "rank": 4,
       "type": "movie",
-      "id": 1406357,
-      "title": "フロントライン",
-      "poster": "/7EpPUA0spntsJrO01OfTkplEl5Q.jpg",
-      "year": "2025",
-      "netflix_title": "Frontline - Yokohama Bay"
+      "id": 1499673,
+      "title": "レンタル家族",
+      "poster": "/WBQi5ATGOvrWXVXT9m7VBTG2Fk.jpg",
+      "year": "2026",
+      "netflix_title": "Rental Family"
     },
     {
       "rank": 5,
       "type": "movie",
-      "id": 1566508,
-      "title": "Flight Risk",
-      "poster": "/m9JF4qGpJj2KCGWnTdiOY7GojCH.jpg",
-      "year": "2025",
-      "netflix_title": "Flight Risk"
+      "id": 1300790,
+      "title": "ふしぎ駄菓子屋 銭天堂",
+      "poster": "/1L9NOYp2igCW2RrYGTWSbVY1rPY.jpg",
+      "year": "2024",
+      "netflix_title": "The Supernatural Sweet Shop: The Movie"
     },
     {
       "rank": 6,
       "type": "movie",
-      "id": 394448,
-      "title": "ヒメアノ～ル",
-      "poster": "/gPxELHu6pigRe2Ebvo8QaB7qkne.jpg",
-      "year": "2016",
-      "netflix_title": "Himeanole"
+      "id": 283566,
+      "title": "シン・エヴァンゲリオン劇場版:||",
+      "poster": "/m4pgO8iyafIrbjN1hJ7hAOsQfjo.jpg",
+      "year": "2021",
+      "netflix_title": "EVANGELION:3.0+1.01 Thrice Upon a Time"
     },
     {
       "rank": 7,
       "type": "movie",
-      "id": 660064,
-      "title": "影裏",
-      "poster": "/mBdyiYIHAUV85QSiccWA56VXIRJ.jpg",
-      "year": "2019",
-      "netflix_title": "The Back of Shadow"
+      "id": 1392823,
+      "title": "Greenland",
+      "poster": "/jmqG1XdDakShC9THu7NSIQC0Rzc.jpg",
+      "year": "2024",
+      "netflix_title": "Greenland"
     },
     {
       "rank": 8,
+      "type": "movie",
+      "id": 1559982,
+      "title": "Give Me Some Sugah",
+      "poster": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "year": "2026",
+      "netflix_title": "Give Me Some Sugah"
+    },
+    {
+      "rank": 9,
       "type": "movie",
       "id": 15137,
       "title": "ヱヴァンゲリヲン新劇場版：序",
@@ -77,36 +86,18 @@
       "netflix_title": "EVANGELION:1.11 You Are (Not) Alone."
     },
     {
-      "rank": 9,
-      "type": "movie",
-      "id": 717930,
-      "title": "カンダハル 突破せよ",
-      "poster": "/cEG4OsqKExovU9eJZviV5djspr3.jpg",
-      "year": "2023",
-      "netflix_title": "Kandahar"
-    },
-    {
       "rank": 10,
       "type": "movie",
-      "id": 283566,
-      "title": "シン・エヴァンゲリオン劇場版:||",
-      "poster": "/m4pgO8iyafIrbjN1hJ7hAOsQfjo.jpg",
-      "year": "2021",
-      "netflix_title": "EVANGELION:3.0+1.01 Thrice Upon a Time"
+      "id": 22843,
+      "title": "ヱヴァンゲリヲン新劇場版：破",
+      "poster": "/7o2JoenPNslllUBtJkrVZcLKzWE.jpg",
+      "year": "2009",
+      "netflix_title": "EVANGELION:2.22 You Can (Not) Advance."
     }
   ],
   "tv": [
     {
       "rank": 1,
-      "type": "tv",
-      "id": 344318,
-      "title": "ハニートラップ",
-      "poster": "/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
-      "year": "2026",
-      "netflix_title": "HONEY TRAP"
-    },
-    {
-      "rank": 2,
       "type": "tv",
       "id": 283220,
       "title": "国民クイズ",
@@ -115,22 +106,31 @@
       "netflix_title": "Quiztopia"
     },
     {
+      "rank": 2,
+      "type": "tv",
+      "id": 344318,
+      "title": "ハニートラップ",
+      "poster": "/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
+      "year": "2026",
+      "netflix_title": "HONEY TRAP"
+    },
+    {
       "rank": 3,
       "type": "tv",
-      "id": 329490,
-      "title": "LOST10",
-      "poster": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
+      "id": 332713,
+      "title": "南田南弁護士は天才肌",
+      "poster": "/loGUdp0KQWIkh4b82Wb1ElLUYEQ.jpg",
       "year": "2026",
-      "netflix_title": "LOST10"
+      "netflix_title": "Extraordinary Attorney Minami"
     },
     {
       "rank": 4,
       "type": "tv",
-      "id": 332713,
-      "title": "南田南弁護士は天才肌",
-      "poster": "/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
-      "year": "2026",
-      "netflix_title": "Extraordinary Attorney Minami"
+      "id": 46084,
+      "title": "鍵のかかった部屋",
+      "poster": "/b9ezrMveJz9Q477bKi1kUDJvXm5.jpg",
+      "year": "2012",
+      "netflix_title": "The Locked Room Murders"
     },
     {
       "rank": 5,
@@ -144,23 +144,14 @@
     {
       "rank": 6,
       "type": "tv",
-      "id": 332261,
-      "title": "ポリティカルパン",
-      "poster": "/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
+      "id": 329490,
+      "title": "LOST10",
+      "poster": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
       "year": "2026",
-      "netflix_title": "PoliticaLupin"
+      "netflix_title": "LOST10"
     },
     {
       "rank": 7,
-      "type": "tv",
-      "id": 326247,
-      "title": "フールナイト",
-      "poster": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-      "year": "2026",
-      "netflix_title": "Fool Night"
-    },
-    {
-      "rank": 8,
       "type": "tv",
       "id": 218038,
       "title": "VIVANT",
@@ -169,13 +160,22 @@
       "netflix_title": "Vivant"
     },
     {
+      "rank": 8,
+      "type": "tv",
+      "id": 332261,
+      "title": "ポリティカルパン",
+      "poster": "/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
+      "year": "2026",
+      "netflix_title": "PoliticaLupin"
+    },
+    {
       "rank": 9,
       "type": "tv",
-      "id": 44727,
-      "title": "ラッキーセブン",
-      "poster": "/mPnBkzmndJRsSz9LxTJaxifoaCU.jpg",
-      "year": "2012",
-      "netflix_title": "Lucky Seven"
+      "id": 82596,
+      "title": "エミリー、パリへ行く",
+      "poster": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "year": "2020",
+      "netflix_title": "Emily in Paris"
     },
     {
       "rank": 10,
